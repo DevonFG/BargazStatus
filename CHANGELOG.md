@@ -19,6 +19,13 @@ specific platform to have new content. In cases like that, the untested feature 
 Additional Note: Error versions can have beta, dev, and release version
 before and afterwards due to the multi-use of the version type.
 
+## v26.0.1 - Dec 28
+- Added package.json and package-lock.json
+- Added support for Node.js 26 LTS
+- Added better-sqlite3 dependency
+- Added .env.example for future service configuration
+- Updated .gitignore for development files
+
 ## v26.0.0 - Dec 25
 - Created BargazStatus repository
 - Created CHANGELOG.md

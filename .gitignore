@@ -1,6 +1,16 @@
 # Ignore everything by default
 *
 
+# Repository Files
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
+!/package.json
+!/package-lock.json
+!/.env.example
+
+# Systemd and Hardware Indicators
+!/systemd/
+!/systemd/**
+!/systemd/power-led.sh
+!/systemd/bargaz-power-led.service
